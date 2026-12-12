@@ -11,7 +11,23 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Science" />
-    <lastBuildDate>Thu, 10 Dec 2026 21:53:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:39:23 +0000</lastBuildDate>
+    <item>
+      <title>12月12日：乳牛のストレスと行動変化：酪農現場の課題と対策</title>
+      <description>集約的酪農における痛みや暑熱、過密、人との関わりといったストレッサーが、乳牛の横臥時間や反芻などの行動に及ぼす影響と軽減策をまとめた総説論文を解説。ストレス軽減が生産性向上に直結する点に着目し、センサー技術の活用や経営上のメリットを軸にしたアニマルウェルフェア普及のあり方を考察します。
+
+出典一覧：https://piinatsu123-tech.github.io/aipodcast/sources/2026-12-12.html</description>
+      <itunes:summary>集約的酪農における痛みや暑熱、過密、人との関わりといったストレッサーが、乳牛の横臥時間や反芻などの行動に及ぼす影響と軽減策をまとめた総説論文を解説。ストレス軽減が生産性向上に直結する点に着目し、センサー技術の活用や経営上のメリットを軸にしたアニマルウェルフェア普及のあり方を考察します。
+
+出典一覧：https://piinatsu123-tech.github.io/aipodcast/sources/2026-12-12.html</itunes:summary>
+      <link>https://piinatsu123-tech.github.io/aipodcast/sources/2026-12-12.html</link>
+      <guid isPermaLink="false">ep-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 10:39:23 +0000</pubDate>
+      <enclosure url="https://storage.googleapis.com/piinatsu-research-radio/episodes/ep-2026-12-12.mp3" length="15544382" type="audio/mpeg" />
+      <itunes:duration>0:32:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12月11日：常同行動は動物福祉の信頼できる指標か？</title>
       <description>動物の常同行動と福祉の関係を検証した論文を解説。常同行動を生む環境は劣悪ですが、同じ環境内では行動を示す個体の方がストレスに対処できている場合があると判明しました。表面的な行動の抑制や数値化にとらわれず、根本的な動機に向き合う現場管理や評価制度のあり方を考えます。
