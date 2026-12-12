@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>パーソナル研究ラジオ ニュース</title>
+    <link>https://piinatsu123-tech.github.io/aipodcast/news/</link>
+    <description>金融・経済とIT・テクノロジーの重要なニュースを、AIが日本語で解説する個人用の番組です。</description>
+    <language>ja</language>
+    <atom:link href="https://piinatsu123-tech.github.io/aipodcast/news/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>菜月</itunes:author>
+    <itunes:summary>金融・経済とIT・テクノロジーの重要なニュースを、AIが日本語で解説する個人用の番組です。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Science" />
+    <lastBuildDate>Sat, 12 Dec 2026 10:41:25 +0000</lastBuildDate>
+    <item>
+      <title>12月12日：GPT6.3発表、NVIDIA半導体密輸問題、楽天証券漏洩ほか</title>
+      <description>OpenAIの新モデル「GPT6.3アストラ」の発表、NVIDIAのAI半導体中国密輸をめぐる米議会での追及、楽天証券の顧客情報漏洩会見、アイルランドのデータセンター電力消費による電気代高騰の4つのニュースを解説。技術の急進化と、安全保障・管理体制・インフラとの摩擦について考察します。
+
+出典一覧：https://piinatsu123-tech.github.io/aipodcast/news/sources/2026-12-12.html</description>
+      <itunes:summary>OpenAIの新モデル「GPT6.3アストラ」の発表、NVIDIAのAI半導体中国密輸をめぐる米議会での追及、楽天証券の顧客情報漏洩会見、アイルランドのデータセンター電力消費による電気代高騰の4つのニュースを解説。技術の急進化と、安全保障・管理体制・インフラとの摩擦について考察します。
+
+出典一覧：https://piinatsu123-tech.github.io/aipodcast/news/sources/2026-12-12.html</itunes:summary>
+      <link>https://piinatsu123-tech.github.io/aipodcast/news/sources/2026-12-12.html</link>
+      <guid isPermaLink="false">news-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 10:41:25 +0000</pubDate>
+      <enclosure url="https://storage.googleapis.com/piinatsu-research-radio/episodes/news-2026-12-12.mp3" length="5887934" type="audio/mpeg" />
+      <itunes:duration>0:12:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
